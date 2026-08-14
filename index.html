@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#17324d">
+  <title>시편 성경퀴즈 120</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <div class="eyebrow">CEN Bible Quiz</div>
+    <h1>시편 성경퀴즈 120</h1>
+    <p>기존 100문항 + 빈칸형 20문항 · 추가문항 난이도 상 40% / 중 30% / 하 30%</p>
+  </div>
+</header>
+
+<main>
+<section class="stats">
+  <div><b>120</b><span>전체 문항</span></div>
+  <div><b>70</b><span>객관식</span></div>
+  <div><b>30</b><span>기존 주관식</span></div>
+  <div><b>20</b><span>추가 빈칸형</span></div>
+</section>
+
+<section class="panel controls">
+  <h2>출제 설정</h2>
+  <div class="grid">
+    <label>문제 유형
+      <select id="typeFilter">
+        <option value="전체">전체</option>
+        <option value="객관식">객관식</option>
+        <option value="주관식">주관식 전체</option>
+        <option value="빈칸형">빈칸형만</option>
+      </select>
+    </label>
+    <label>난이도
+      <select id="difficultyFilter">
+        <option value="전체">전체</option>
+        <option value="하">하</option>
+        <option value="중">중</option>
+        <option value="상">상</option>
+      </select>
+    </label>
+    <label>장
+      <select id="chapterFilter">
+        <option value="전체">전체</option>
+        <option value="1">1편</option><option value="2">2편</option><option value="3">3편</option><option value="4">4편</option><option value="5">5편</option><option value="6">6편</option><option value="7">7편</option><option value="8">8편</option><option value="9">9편</option><option value="10">10편</option><option value="11">11편</option><option value="12">12편</option><option value="13">13편</option><option value="14">14편</option><option value="15">15편</option><option value="16">16편</option><option value="17">17편</option><option value="18">18편</option><option value="19">19편</option><option value="20">20편</option><option value="21">21편</option><option value="22">22편</option><option value="23">23편</option><option value="24">24편</option><option value="25">25편</option><option value="26">26편</option><option value="27">27편</option><option value="28">28편</option><option value="29">29편</option><option value="30">30편</option><option value="31">31편</option><option value="32">32편</option><option value="33">33편</option><option value="34">34편</option><option value="35">35편</option><option value="36">36편</option><option value="37">37편</option><option value="38">38편</option><option value="39">39편</option><option value="40">40편</option><option value="41">41편</option><option value="42">42편</option><option value="43">43편</option><option value="44">44편</option><option value="45">45편</option><option value="46">46편</option><option value="47">47편</option><option value="48">48편</option><option value="49">49편</option><option value="50">50편</option><option value="51">51편</option><option value="52">52편</option><option value="53">53편</option><option value="54">54편</option><option value="55">55편</option><option value="56">56편</option><option value="57">57편</option><option value="58">58편</option><option value="59">59편</option><option value="60">60편</option><option value="61">61편</option><option value="62">62편</option><option value="63">63편</option><option value="64">64편</option><option value="65">65편</option><option value="66">66편</option><option value="67">67편</option><option value="68">68편</option><option value="69">69편</option><option value="70">70편</option><option value="71">71편</option><option value="72">72편</option><option value="73">73편</option><option value="74">74편</option><option value="75">75편</option><option value="76">76편</option><option value="77">77편</option><option value="78">78편</option><option value="79">79편</option><option value="80">80편</option><option value="81">81편</option><option value="82">82편</option><option value="83">83편</option><option value="84">84편</option><option value="85">85편</option><option value="86">86편</option><option value="87">87편</option><option value="88">88편</option><option value="89">89편</option><option value="90">90편</option><option value="91">91편</option><option value="92">92편</option><option value="93">93편</option><option value="94">94편</option><option value="95">95편</option><option value="96">96편</option><option value="97">97편</option><option value="98">98편</option><option value="99">99편</option><option value="100">100편</option><option value="101">101편</option><option value="102">102편</option><option value="103">103편</option><option value="104">104편</option><option value="105">105편</option><option value="106">106편</option><option value="107">107편</option><option value="108">108편</option><option value="109">109편</option><option value="110">110편</option><option value="111">111편</option><option value="112">112편</option><option value="113">113편</option><option value="114">114편</option><option value="115">115편</option><option value="116">116편</option><option value="117">117편</option><option value="118">118편</option><option value="119">119편</option><option value="120">120편</option><option value="121">121편</option><option value="122">122편</option><option value="123">123편</option><option value="124">124편</option><option value="125">125편</option><option value="126">126편</option><option value="127">127편</option><option value="128">128편</option><option value="129">129편</option><option value="130">130편</option><option value="131">131편</option><option value="132">132편</option><option value="133">133편</option><option value="134">134편</option><option value="135">135편</option><option value="136">136편</option><option value="137">137편</option><option value="138">138편</option><option value="139">139편</option><option value="140">140편</option><option value="141">141편</option><option value="142">142편</option><option value="143">143편</option><option value="144">144편</option><option value="145">145편</option><option value="146">146편</option><option value="147">147편</option><option value="148">148편</option><option value="149">149편</option><option value="150">150편</option>
+      </select>
+    </label>
+    <label>출제 문항 수
+      <input id="countInput" type="number" min="1" max="120" value="20">
+    </label>
+  </div>
+  <div class="checks">
+    <label><input id="randomize" type="checkbox" checked> 무작위 출제</label>
+    <label><input id="showRefDuring" type="checkbox"> 풀이 중 성경 장절 표시</label>
+  </div>
+  <div class="actions">
+    <button id="startBtn" class="primary">퀴즈 시작</button>
+    <button id="showAllBtn">180문항 보기</button>
+  </div>
+</section>
+
+<section class="panel downloads">
+  <h2>파일 다운로드</h2>
+  <p>브라우저에서 바로 문제지·정답지를 파일로 저장할 수 있습니다.</p>
+  <div class="actions wrap">
+    <button data-download="questions-txt">문제지 TXT</button>
+    <button data-download="answers-txt">정답지 TXT</button>
+    <button data-download="questions-csv">문제지 CSV</button>
+    <button data-download="answers-csv">정답지 CSV</button>
+    <button data-download="json">문제은행 JSON</button>
+  </div>
+</section>
+
+<section id="quizPanel" class="panel quiz hidden">
+  <div class="quizbar">
+    <span id="progressText"></span>
+    <span id="scoreText"></span>
+  </div>
+  <div class="progress"><i id="progressBar"></i></div>
+  <div id="questionCard"></div>
+  <div class="actions">
+    <button id="prevBtn">이전</button>
+    <button id="checkBtn" class="primary">정답 확인</button>
+    <button id="nextBtn">다음</button>
+  </div>
+</section>
+
+<section id="resultPanel" class="panel hidden"></section>
+
+<section id="bankPanel" class="panel hidden">
+  <div class="bankhead">
+    <h2>문제은행 180문항</h2>
+    <button id="hideAllBtn">닫기</button>
+  </div>
+  <div id="bankList"></div>
+</section>
+</main>
+
+<footer>
+  <p>※ 성경 장절 표기는 시편 기준입니다. 서술형은 예시답안의 핵심 내용 중심으로 채점하세요.</p>
+  <p>오프라인 사용 가능 · 독립 PWA</p>
+</footer>
+
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
